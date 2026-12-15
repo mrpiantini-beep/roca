@@ -1,5 +1,8 @@
 (function () {
   var D = {
+    "Últimas publicaciones": "Latest posts", "Síganos en Instagram": "Follow us on Instagram",
+    "Novedades, eventos y publicaciones de la Firma en @jjrocaasociados": "News, events and posts from the Firm at @jjrocaasociados",
+    "Publicación de Instagram de JJ Roca & Asociados": "Instagram post by JJ Roca & Asociados",
     "Asesoría jurídica integral.": "Comprehensive legal counsel.",
     "Equipo de trabajo unido": "United team at work",
     "Ubicación de JJ Roca & Asociados": "JJ Roca & Asociados location",
