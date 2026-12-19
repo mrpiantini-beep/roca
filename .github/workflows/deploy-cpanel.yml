@@ -1,0 +1,56 @@
+name: Publicar en cPanel
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+concurrency:
+  group: deploy-cpanel
+  cancel-in-progress: false
+
+permissions:
+  contents: read
+  issues: write
+
+jobs:
+  publicar:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Verificar el sitio (freno de seguridad)
+        run: python3 tools/verificar.py .
+
+      - name: Preparar archivos a publicar
+        run: |
+          mkdir -p deploy
+          cp index.html deploy/
+          cp -r assets guias deploy/
+          cp cpanel/.htaccess deploy/.htaccess
+
+      - name: Subir a cPanel por FTP
+        uses: SamKirkland/FTP-Deploy-Action@v4.3.5
+        with:
+          server: ${{ secrets.FTP_SERVER }}
+          username: ${{ secrets.FTP_USERNAME }}
+          password: ${{ secrets.FTP_PASSWORD }}
+          protocol: ${{ vars.FTP_PROTOCOL || 'ftps' }}
+          local-dir: ./deploy/
+          server-dir: ./
+          # Nunca tocar lo que genera el servidor (Instagram) ni carpetas de cPanel
+          exclude: |
+            **/.git*
+            **/.git*/**
+            ig/**
+            .well-known/**
+            cgi-bin/**
+
+      - name: Avisar si falló
+        if: failure()
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh issue create --repo "${{ github.repository }}" \
+            --title "La publicación en cPanel falló ($(date -u +%Y-%m-%d\ %H:%M) UTC)" \
+            --body "Commit: ${{ github.sha }} por @${{ github.actor }}. El sitio en línea NO cambió. Detalle: ${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}"
