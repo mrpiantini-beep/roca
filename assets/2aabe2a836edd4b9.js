@@ -1,5 +1,7 @@
 (function () {
   var D = {
+    "Gabriela Tellerías forma parte del área de Administración de JJ Roca & Asociados. Su labor respalda la atención que la Firma ofrece a sus clientes nacionales e internacionales.": "Gabriela Tellerías is part of the Administration department of JJ Roca & Asociados. This work supports the service the Firm provides to its local and international clients.",
+    "Licenciatura en Mercadeo, Magna Cum Laude, Universidad Iberoamericana (UNIBE), 2025": "Bachelor's Degree in Marketing, Magna Cum Laude, Universidad Iberoamericana (UNIBE), 2025",
     "Oportunidades actuales": "Current opportunities",
     "Tiempo completo · Oficina Santo Domingo": "Full-time · Santo Domingo office",
     "En ROCA siempre queremos conocer nuevos talentos. Buscamos personas comprometidas, con iniciativa y deseos de aprender, que disfruten el trabajo en equipo y aporten ideas para servir mejor a nuestros clientes. Ofrecemos un ambiente ágil, retos profesionales y espacio para crecer. Si desea formar parte de la Firma, elija la posición de su interés y envíenos su currículum.": "At ROCA, we are always keen to meet new talent. We look for committed people with initiative and a desire to learn, who enjoy teamwork and contribute ideas to serve our clients better. We offer an agile environment, professional challenges and room to grow. If you would like to join the Firm, choose the position that interests you and send us your résumé.",
