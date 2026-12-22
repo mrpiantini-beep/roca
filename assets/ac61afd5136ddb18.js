@@ -1,5 +1,8 @@
 (function () {
   var D = {
+    "IFLR1000 2027 · Highly Regarded en Banca y Finanzas, Fusiones y Adquisiciones y Desarrollo de Proyectos": "IFLR1000 2027 · Highly Regarded in Banking and Finance, Mergers and Acquisitions and Project Development",
+    "IFLR1000 2026 · Highly Regarded en Banca y Finanzas, Fusiones y Adquisiciones y Desarrollo de Proyectos": "IFLR1000 2026 · Highly Regarded in Banking and Finance, Mergers and Acquisitions and Project Development",
+    "IFLR1000 2023 · Highly Regarded en Banca y Finanzas, Fusiones y Adquisiciones y Desarrollo de Proyectos": "IFLR1000 2023 · Highly Regarded in Banking and Finance, Mergers and Acquisitions and Project Development",
     "IFLR1000 2027 · Notable Practitioner en Banca y Finanzas, Fusiones y Adquisiciones y Desarrollo de Proyectos": "IFLR1000 2027 · Notable Practitioner in Banking and Finance, Mergers and Acquisitions and Project Development",
     "IFLR1000 2026 · Notable Practitioner en Banca y Finanzas, Fusiones y Adquisiciones y Desarrollo de Proyectos": "IFLR1000 2026 · Notable Practitioner in Banking and Finance, Mergers and Acquisitions and Project Development",
     "Maestría en Derecho (LL.M.), Derecho Económico y Derecho de la Competencia, Georgetown University": "Master of Laws (LL.M.), Economic Law and Competition Law, Georgetown University",
