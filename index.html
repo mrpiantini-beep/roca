@@ -2040,7 +2040,7 @@ class Component extends DCLogic {
       practicaBg: prc === 'todas' ? 'transparent' : '#333333', practicaFg: prc === 'todas' ? '#333333' : '#fff',
       practicasFiltro: PR.map(([k, t]) => ({ t, go: () => this.setState({ practica: k, prOpen: false }), bg: prc === k ? '#F2F2F2' : '#fff' }))
     };
-    const items = [['equipo', 'Nuestro Equipo'], ['practicas', 'Áreas de Práctica'], ['firma', 'Sobre la Firma'], ['recursos', 'Publicaciones'], ['carreras', 'Carreras']];
+    const items = [['firma', 'Sobre la Firma'], ['equipo', 'Nuestro Equipo'], ['practicas', 'Áreas de Práctica'], ['recursos', 'Publicaciones'], ['carreras', 'Carreras']];
     const hdrs = {
       firma: { k: 'La Firma', t: 'Desde 1998, al servicio de nuestros clientes.', t1: 'Desde 1998, ', t2: 'al servicio de nuestros clientes', d: '' },
       practicas: { k: 'Áreas de Práctica', t: 'Veintiún áreas de práctica.', t1: 'Veintiún áreas ', t2: 'de práctica', d: 'Asesoría integral para empresas, inversionistas y titulares de derechos en la República Dominicana.' },
